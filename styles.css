@@ -1,0 +1,136 @@
+.vads-modal {
+	width: min(840px, 92vw);
+}
+
+.vads-root {
+	display: flex;
+	flex-direction: column;
+	gap: 12px;
+}
+
+.vads-controls {
+	display: flex;
+	flex-wrap: wrap;
+	gap: 8px;
+	margin-bottom: 10px;
+}
+
+.vads-kpis {
+	display: grid;
+	grid-template-columns: repeat(auto-fit, minmax(140px, 1fr));
+	gap: 10px;
+}
+
+.vads-kpi-card {
+	background: var(--background-secondary);
+	border: 1px solid var(--background-modifier-border);
+	border-radius: var(--radius-m);
+	padding: 10px 12px;
+}
+
+.vads-kpi-label {
+	font-size: var(--font-ui-smaller);
+	color: var(--text-muted);
+}
+
+.vads-kpi-value {
+	font-size: var(--font-ui-large);
+	font-weight: 600;
+	margin-top: 4px;
+}
+
+.vads-banner {
+	background: var(--background-secondary-alt);
+	border-left: 3px solid var(--interactive-accent);
+	padding: 8px 12px;
+	font-size: var(--font-ui-small);
+}
+
+.vads-error {
+	color: var(--text-error);
+	font-size: var(--font-ui-small);
+}
+
+.vads-section-title {
+	margin: 8px 0 4px;
+	font-size: var(--font-ui-medium);
+}
+
+.vads-endpoint-list,
+.vads-diff-list {
+	display: flex;
+	flex-direction: column;
+	gap: 6px;
+}
+
+.vads-endpoint-row,
+.vads-diff-row {
+	display: flex;
+	align-items: center;
+	gap: 10px;
+	background: var(--background-secondary);
+	border: 1px solid var(--background-modifier-border);
+	border-radius: var(--radius-s);
+	padding: 8px 10px;
+	font-size: var(--font-ui-small);
+}
+
+.vads-method {
+	font-weight: 700;
+	font-size: var(--font-ui-smaller);
+	padding: 2px 6px;
+	border-radius: var(--radius-s);
+	min-width: 52px;
+	text-align: center;
+	color: var(--text-on-accent);
+	background: var(--interactive-accent);
+}
+
+.vads-method-get {
+	background: var(--color-blue);
+}
+
+.vads-method-post {
+	background: var(--color-green);
+}
+
+.vads-method-put,
+.vads-method-patch {
+	background: var(--color-orange);
+}
+
+.vads-method-delete {
+	background: var(--color-red);
+}
+
+.vads-path {
+	font-family: var(--font-monospace);
+	flex: 1;
+}
+
+.vads-meta {
+	color: var(--text-muted);
+	font-size: var(--font-ui-smaller);
+}
+
+.vads-diff-sev {
+	font-weight: 700;
+	font-size: var(--font-ui-smaller);
+	padding: 2px 6px;
+	border-radius: var(--radius-s);
+}
+
+.vads-diff-breaking .vads-diff-sev {
+	background: var(--color-red);
+	color: var(--text-on-accent);
+}
+
+.vads-diff-warning .vads-diff-sev {
+	background: var(--color-orange);
+	color: var(--text-on-accent);
+}
+
+.vads-diff-non-breaking .vads-diff-sev {
+	background: var(--color-green);
+	color: var(--text-on-accent);
+}

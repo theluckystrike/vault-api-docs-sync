@@ -1,0 +1,22 @@
+{
+	"id": "vault-api-docs-sync",
+	"name": "Vault API Docs Sync",
+	"version": "1.0.0",
+	"changes": [
+		"Initial release of Vault API Docs Sync."
+	],
+	"tip": "Run Open API docs sync dashboard from the command palette to inspect parsed endpoints, Bases catalogs, and schema diffs.",
+	"thanks": "Hi, I am Michael, a solo developer in Poland. Vault API Docs Sync is part of the NoteMods collection of focused local-first tools. Thank you for trying it in your vault.",
+	"related": [
+		{
+			"id": "vault-schema-guard",
+			"name": "Vault Schema Guard",
+			"blurb": "Validate Markdown frontmatter properties against local vault schemas before notes drift."
+		},
+		{
+			"id": "yaml-json-toml-converter",
+			"name": "YAML JSON TOML Converter",
+			"blurb": "Convert configuration blocks cleanly between YAML, JSON, and TOML directly inside Obsidian."
+		}
+	]
+}
