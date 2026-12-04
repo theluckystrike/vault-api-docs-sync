@@ -1,11 +1,11 @@
 {
-	"id": "vault-api-docs-sync",
-	"name": "Vault API Docs Sync",
-	"version": "1.0.0",
-	"minAppVersion": "1.13.4",
-	"description": "Local-first OpenAPI and JSON Schema parser and Markdown endpoint generator with Bases API catalog and Pro schema-diff export.",
-	"author": "Michael Lip",
-	"authorUrl": "https://github.com/theluckystrike",
-	"fundingUrl": "https://github.com/sponsors/theluckystrike/sponsorships?tier_id=690565",
-	"isDesktopOnly": false
+  "id": "vault-api-docs-sync",
+  "name": "Vault API Docs Sync",
+  "version": "1.0.1",
+  "minAppVersion": "1.13.4",
+  "description": "Local-first OpenAPI and JSON Schema parser and Markdown endpoint generator with Bases API catalog and Pro schema-diff export.",
+  "author": "Michael Lip",
+  "authorUrl": "https://github.com/theluckystrike",
+  "fundingUrl": "https://github.com/sponsors/theluckystrike/sponsorships?tier_id=690565",
+  "isDesktopOnly": false
 }
